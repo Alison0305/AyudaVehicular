@@ -1,0 +1,1 @@
+"""Aplicación AyudaVehicular - Backend FastAPI."""
